@@ -1,0 +1,3 @@
+OPENAI_API_KEY=demo-key-not-valid
+MODEL_NAME=deepseek/deepseek-v4.1-flash-1017
+MODEL_BASE_URL=https://rus-gpt.com/api/v1
