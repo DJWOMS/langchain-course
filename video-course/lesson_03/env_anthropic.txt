@@ -1,0 +1,4 @@
+MODEL_PROVIDER=anthropic
+MODEL_NAME=claude-haiku-5-5
+MODEL_API_KEY=demo-key-not-valid
+MODEL_BASE_URL=

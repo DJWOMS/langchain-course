@@ -1,0 +1,4 @@
+MODEL_PROVIDER=openai
+MODEL_NAME=gpt-6.1-terra
+MODEL_API_KEY=demo-key-not-valid
+MODEL_BASE_URL=
